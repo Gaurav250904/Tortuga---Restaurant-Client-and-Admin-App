@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "75248493977",
+    "project_id": "tortuga-7bd52",
+    "storage_bucket": "tortuga-7bd52.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:75248493977:android:810dd433ab329365b65f08",
+        "android_client_info": {
+          "package_name": "com.example.admin_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJzmvKmN5tcf_w1gUz7J5CEgIQ3PIro_s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
